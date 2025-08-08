@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+ipykernel
+tqdm
+tensorflow
+typing-extensions
+streamlit
+fastapi
+uvicorn
+pillow
+requests
